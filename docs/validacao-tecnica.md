@@ -22,3 +22,8 @@ Em ensaio local a 768 px, DPR 1, as duas imagens do comparador passaram de **132
 - O workflow `Quality` executa lint, TypeScript, build, Playwright em Chromium e auditoria npm com bloqueio para alta/crítica. O resultado local não substitui o resultado do GitHub Actions nem altera o site publicado.
 
 Referências: [Next.js Image](https://nextjs.org/docs/app/api-reference/components/image), [Playwright CI](https://playwright.dev/docs/ci), [aviso de Next.js](https://github.com/advisories/GHSA-2464-fhr4-w9xw), [aviso de cross-spawn](https://github.com/advisories/GHSA-w3gc-668g-rf8f) e [aviso de minimatch](https://github.com/advisories/GHSA-c859-jr93-m5j4).
+
+
+## Revalidação de 31/12/2026
+
+Após a migração da conta, o CI detectou quatro entradas novas de auditoria (uma alta e três moderadas). Aplicada correção compatível de dependências transitivas, sem `--force` e sem alteração do código da aplicação. Em checkout limpo, Node 24, npm ci, lint, typecheck, build, 5/5 Playwright/Chromium e auditorias completa e de produção passaram com 0 vulnerabilidades reportadas. O CI remoto e a Preview serão verificados separadamente antes da integração.
