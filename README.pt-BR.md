@@ -121,7 +121,7 @@ src/
 ### Instalação
 
 ```bash
-git clone https://github.com/DevKaz-source/apex-performance.git
+git clone https://github.com/voiden-dev/apex-performance.git
 cd apex-performance
 npm install
 npm run dev
@@ -160,7 +160,7 @@ Próximas entregas:
 
 ## Autor
 
-Desenvolvido por [DevKaz-source](https://github.com/DevKaz-source) como projeto de portfólio profissional.
+Desenvolvido por [Voiden](https://github.com/voiden-dev) como projeto de portfólio profissional.
 
 ## Validação automatizada
 
