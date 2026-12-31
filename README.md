@@ -48,7 +48,7 @@ The project was also structured as a reusable foundation for future commercial w
 - Demonstration testimonials clearly identified as fictional
 - Accessible FAQ using native HTML elements
 - Demonstration location with an embedded map
-- Contact form with native validation that prepares a structured WhatsApp message
+- Contact form with native validation and a local preview using sample selections only
 - Floating WhatsApp shortcut
 - Complete footer with navigation and concept-project disclaimer
 - Metadata, favicon, visible focus states, and reduced-motion support
@@ -75,7 +75,7 @@ Sections, layout components, shared elements, and interactive components are sep
 
 ### Contact form without data storage
 
-The contact form validates fields in the browser and creates an organized WhatsApp message. No information is stored by the application. In a real client project, the destination link can be configured with the company’s WhatsApp number.
+The contact form uses sample selections only. It renders a local preview without opening WhatsApp or collecting personal details. An explicit link may open the sample in WhatsApp with no recipient; nothing is sent by the site. The map is illustrative.
 
 ### Fictional company and search indexing
 
@@ -115,13 +115,13 @@ src/
 
 ### Requirements
 
-- Node.js 20 or later
+- Node.js 24 LTS (used in CI)
 - npm
 
 ### Installation
 
 ```bash
-git clone https://github.com/DevKaz-source/apex-performance.git
+git clone https://github.com/voiden-dev/apex-performance.git
 cd apex-performance
 npm install
 npm run dev
@@ -160,4 +160,12 @@ Next deliverables:
 
 ## Author
 
-Developed by [DevKaz-source](https://github.com/DevKaz-source) as a professional portfolio project.
+Developed by [Voiden](https://github.com/voiden-dev) as a professional portfolio project.
+
+## Automated checks
+
+Run `npm ci`, `npm run lint`, `npm run typecheck`, `npm run build`,
+`npx playwright install chromium`, then `npm run test:e2e`. Chromium tests cover keyboard focus, mobile touch,
+contact preview and fictional labels without calling third-party services.
+
+[Technical validation results (Portuguese)](docs/validacao-tecnica.md)
